@@ -4,7 +4,7 @@ Fecha: 03/11/2021
 ## ¿Qué es un estilo Arquitectónico?
 En el desarrollo de software un estilo arquitectónico es un conjunto de decisiones de diseño arquitectural que son aplicables en un contexto de desarrollo específico, restringen las decisiones de diseño de un sistema a ese contexto y plantean como objetivo ciertas cualidades para el sistema resultante.
 Establecen un vocabulario común, donde se dan nombres a los componentes y conectores, así como a los elementos de datos establecen un conjunto de reglas de configuración, como la topología del sistema Definen una semántica para las reglas de composición de los elementos Posibilitan el análisis de los sistemas construidos sobre el estilo.
-Ejemplos:
+### Ejemplos:
 1. Influenciados por los Lenguajes de Programación
 -	Programación estructurada
 -	Orientado a Objetos
@@ -33,7 +33,7 @@ Como Funciona: En este tipo de arquitectura, los servicios se comunican por medi
 ## Microservicios
 Los microservicios son un enfoque arquitectónico y organizativo para el desarrollo de software donde el software está compuesto por pequeños servicios independientes que se comunican a través de API bien definidas. Los propietarios de estos servicios son equipos pequeños independientes.
 Este enfoque de desarrollo de software valora el nivel de detalle, la sencillez y la capacidad para compartir un proceso similar en varias aplicaciones. Es un elemento fundamental de la optimización del desarrollo de aplicaciones hacia un modelo nativo de la nube.
-Beneficios: 
+### Beneficios: 
 -	Aplicaciones listas para comercializarse más rápidamente
 -	Gran capacidad de expansión
 -	Capacidad de recuperación
