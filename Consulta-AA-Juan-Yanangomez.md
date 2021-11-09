@@ -1,4 +1,5 @@
 Nombre: Juan José Yanangomez Salinas
+
 Fecha: 03/11/2021
 
 ## ¿Qué es un estilo Arquitectónico?
@@ -48,4 +49,11 @@ Este enfoque de desarrollo de software valora el nivel de detalle, la sencillez 
 -	Facilidad de implementación
 -	Accesibilidad
 -	Aplicaciones más abiertas
+
+
+## Bibliografias
+* http://blog.osoft.es/index.php/2016/03/24/estilos-y-patrones-de-arquitecturas-de-software/
+* https://www.redhat.com/es/topics/microservices/what-are-microservices
+* https://www.javiergarzas.com/2015/06/microservicios.html
+* https://blog.powerdata.es/el-valor-de-la-gestion-de-datos/bid/394442/qu-es-la-arquitectura-orientada-a-servicios-soa?fbclid=IwAR1JzdU11U6Psp0yoIW7B0u_BiodXaV3w52UwzpXQGpt2djBiL3PVGTCe-E
 
