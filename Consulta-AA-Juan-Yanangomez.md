@@ -22,17 +22,20 @@ Los servicios dentro de este estilo de arquitectura son típicamente "porciones 
 
 Un aspecto importante de la arquitectura basada en servicios es que normalmente utiliza una base de datos compartida de forma centralizada. Esto permite que los servicios aprovechen las consultas SQL y las uniones de la misma manera que lo haría una arquitectura en capas monolítica tradicional. Debido a la pequeña cantidad de servicios (4 a 12), las conexiones de bases de datos no suelen ser un problema en la arquitectura basada en servicios. 
 Sin embargo, los cambios en la base de datos pueden ser un problema.
+
 ### Variantes de Topologia
 
 * La interfaz de usuario monolítica única
 * Dominios de interfaz de usuario
 
-###Diseño y granularidad del servicio
+### Diseño y granularidad del servicio
+
 Los servicios de dominio en una arquitectura basada en servicios generalmente son de grano grueso, cada servicio de dominio generalmente se diseña utilizando un estilo de arquitectura en capas que consta de una capa de fachada API, una capa empresarial y una capa de persistencia.
 Independientemente del diseño del servicio, un servicio de dominio debe contener algún tipo de fachada de acceso a la API con la que interactúa la interfaz de usuario para ejecutar algún tipo de funcionalidad comercial. La fachada de acceso a la API generalmente asume la responsabilidad de 
 organizar la solicitud comercial desde la interfaz de usuario.
 
-###Particionamiento de bases de datos
+### Particionamiento de bases de datos
+
 Los servicios dentro de una arquitectura basada en servicios generalmente comparten una única base de datos monolítica debido a la pequeña cantidad de servicios (4 a 12) dentro de un contexto de aplicación dado. Este acoplamiento de la base de datos puede presentar un problema con respecto a los cambios en el esquema de la tabla de la base de datos. Si no se realiza correctamente, un cambio de esquema de tabla puede afectar potencialmente a todos los servicios, lo que hace que los cambios de base de datos sean una tarea muy costosa en términos de esfuerzo y coordinación.
 
 ## ¿Qué es Estilo orientado a servicios?
