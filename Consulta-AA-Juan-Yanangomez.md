@@ -5,25 +5,13 @@ Fecha: 03/11/2021
 ## ¿Qué es un estilo Arquitectónico?
 En el desarrollo de software un estilo arquitectónico es un conjunto de decisiones de diseño arquitectural que son aplicables en un contexto de desarrollo específico, restringen las decisiones de diseño de un sistema a ese contexto y plantean como objetivo ciertas cualidades para el sistema resultante.
 Establecen un vocabulario común, donde se dan nombres a los componentes y conectores, así como a los elementos de datos establecen un conjunto de reglas de configuración, como la topología del sistema Definen una semántica para las reglas de composición de los elementos Posibilitan el análisis de los sistemas construidos sobre el estilo.
-### Ejemplos:
-1. Influenciados por los Lenguajes de Programación
--	Programación estructurada
--	Orientado a Objetos
-2. Capas
--	Máquinas Virtuales
--	Cliente Servidor
--	n-Tier
-3. Peer-to-Peer
-4. Flujo de Datos
--	Batch
--	Pipes and Filters
-5. Memoria Compartida
--	Blackboard
--	Rule Based
-6. Interprete
-7. Invocación Implícita
--	Event-based
--	Publisher-suscriber
+### Tipos:
+* Arquitectura Centrada en Datos: Un almacén de datos se encuentra en el centro de esta arquitectura, otro componente tiene acceso a él y cuentan con la opción de gestionar los datos de ese almacén. El software cliente tiene acceso a un almacén central, en algunos casos este es pasivo, el software cliente accede a los datos independientemente de cualquier cambio hecho en los datos o las acciones de otro software cliente.
+* Arquitectura de Flujo de Datos: Es una arquitectura de computadores que contrasta directamente con la tradicional Arquitectura de von Neumann o de estructuras de control.
+* Arquitectura de Llamada y retorno: Descomposición jerárquica en subrutinas (componentes) que solucionan una tarea o función definida. Los datos son pasados como parámetros y el manejador principal proporciona un ciclo de control sobre las subrutinas. Reflejan la estructura del lenguaje de programación.
+* Arquitectura Orientada a Objetos: Los componentes de un sistema encapsulan los datos y las operaciones que se deben realizar para manipular los datos. La comunicación y la coordinación entre componentes se consiguen a través del paso de mensaje. La representación de los datos y sus operaciones primitivas asociadas son encapsuladas en un tipo de dato abstracto u objeto.
+* Arquitectura Estratificada: Se crean diferentes capas y cada una realiza operaciones que progresivamente se aproximan más al cuadro de instrucciones de la máquina. En la capa externa, los componentes sirven a las operaciones de interfaz de usuario. En la capa interna, los componentes realizan operaciones de interfaz del sistema. Las capas intermedias proporcionan servicios de utilidad y funciones de software de aplicaciones.
+
 
 ## ¿Qué es Estilo basado en componentes?
 Una arquitectura basada en componentes describe una aproximación de ingeniería de software al diseño y desarrollo de un sistema. Esta arquitectura se enfoca en la descomposición del diseño en componentes funcionales o lógicos que expongan interfaces de comunicación bien definidas. Esto provee un nivel de abstracción mayor que los principios de orientación por objetos y no se enfoca en asuntos específicos de los objetos como los protocolos de comunicación y la forma como se comparte el estado.
