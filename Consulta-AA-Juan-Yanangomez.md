@@ -13,21 +13,27 @@ Establecen un vocabulario común, donde se dan nombres a los componentes y conec
 * Arquitectura Estratificada: Se crean diferentes capas y cada una realiza operaciones que progresivamente se aproximan más al cuadro de instrucciones de la máquina. En la capa externa, los componentes sirven a las operaciones de interfaz de usuario. En la capa interna, los componentes realizan operaciones de interfaz del sistema. Las capas intermedias proporcionan servicios de utilidad y funciones de software de aplicaciones.
 
 
-## ¿Qué es Estilo basado en componentes?
-Una arquitectura basada en componentes describe una aproximación de ingeniería de software al diseño y desarrollo de un sistema. Esta arquitectura se enfoca en la descomposición del diseño en componentes funcionales o lógicos que expongan interfaces de comunicación bien definidas. Esto provee un nivel de abstracción mayor que los principios de orientación por objetos y no se enfoca en asuntos específicos de los objetos como los protocolos de comunicación y la forma como se comparte el estado.
+## ¿Qué es Estilo basado en servicios?
+### Topologia
 
-El estilo de arquitectura basado en componentes tiene las siguientes características:
+La topología básica de la arquitectura basada en servicios sigue una estructura distribuida en capas macro que consta de una interfaz de usuario implementada por separado, servicios generales remotos implementados por separado y una base de datos monolítica.
 
-* Es un estilo de diseño para aplicaciones compuestas de componentes individuales.
-* Pone énfasis en la descomposición del sistema en componentes lógicos o funcionales que tienen interfaces bien definidas.
-* Define una aproximación de diseño que usa componentes discretos, los que se comunican a través de interfaces que contienen métodos, eventos y propiedades.
-### Principios Fundamentales
-* Reusable. Los componentes son usualmente diseñados para ser utilizados en escenarios diferentes por diferentes aplicaciones, sin embargo, algunos componentes pueden ser diseñados para tareas específicas.
-* Sin contexto especifico. Los componentes son diseñados para operar en diferentes ambientes y contextos. Información específica como el estado de los datos deben ser pasadas al componente en vez de incluirlos o permitir al componente acceder a ellos.
-* Extensible. Un componente puede ser extendido desde un componente existente para crear un nuevo comportamiento.
-* Encapsulado. Los componentes exponen interfaces que permiten al programa usar su funcionalidad. Sin revelar detalles internos, detalles del proceso o estado.
-* Independiente. Los Componentes están diseñados para tener una dependencia mínima de otros componentes. Por lo tanto los componentes pueden ser instalados en el ambiente adecuado sin afectar otros componentes o sistemas.
+Los servicios dentro de este estilo de arquitectura son típicamente "porciones de una aplicación" que son independientes y se despliegan por separado. Los servicios se implementan normalmente de la misma manera que lo haría cualquier aplicación monolítica (como un archivo EAR, un archivo WAR o un ensamblado).
 
+Un aspecto importante de la arquitectura basada en servicios es que normalmente utiliza una base de datos compartida de forma centralizada. Esto permite que los servicios aprovechen las consultas SQL y las uniones de la misma manera que lo haría una arquitectura en capas monolítica tradicional. Debido a la pequeña cantidad de servicios (4 a 12), las conexiones de bases de datos no suelen ser un problema en la arquitectura basada en servicios. 
+Sin embargo, los cambios en la base de datos pueden ser un problema.
+### Variantes de Topologia
+
+* La interfaz de usuario monolítica única
+* Dominios de interfaz de usuario
+
+###Diseño y granularidad del servicio
+Los servicios de dominio en una arquitectura basada en servicios generalmente son de grano grueso, cada servicio de dominio generalmente se diseña utilizando un estilo de arquitectura en capas que consta de una capa de fachada API, una capa empresarial y una capa de persistencia.
+Independientemente del diseño del servicio, un servicio de dominio debe contener algún tipo de fachada de acceso a la API con la que interactúa la interfaz de usuario para ejecutar algún tipo de funcionalidad comercial. La fachada de acceso a la API generalmente asume la responsabilidad de 
+organizar la solicitud comercial desde la interfaz de usuario.
+
+###Particionamiento de bases de datos
+Los servicios dentro de una arquitectura basada en servicios generalmente comparten una única base de datos monolítica debido a la pequeña cantidad de servicios (4 a 12) dentro de un contexto de aplicación dado. Este acoplamiento de la base de datos puede presentar un problema con respecto a los cambios en el esquema de la tabla de la base de datos. Si no se realiza correctamente, un cambio de esquema de tabla puede afectar potencialmente a todos los servicios, lo que hace que los cambios de base de datos sean una tarea muy costosa en términos de esfuerzo y coordinación.
 
 ## ¿Qué es Estilo orientado a servicios?
 La arquitectura orientada a los servicios o en sus siglas en inglés (SOA) es un tipo de diseño de software que permite reutilizar sus elementos gracias a las interfaces de servicios que se comunican a través de una red con un lenguaje común. La SOA integra los elementos del software que se implementan y se mantienen por separado, y permite que se comuniquen entre sí y trabajen en conjunto para formar aplicaciones de software en distintos sistemas.
@@ -58,6 +64,5 @@ Este enfoque de desarrollo de software valora el nivel de detalle, la sencillez 
 * https://www.redhat.com/es/topics/microservices/what-are-microservices
 * https://www.javiergarzas.com/2015/06/microservicios.html
 * https://blog.powerdata.es/el-valor-de-la-gestion-de-datos/bid/394442/qu-es-la-arquitectura-orientada-a-servicios-soa?fbclid=IwAR1JzdU11U6Psp0yoIW7B0u_BiodXaV3w52UwzpXQGpt2djBiL3PVGTCe-E
-* https://sites.google.com/site/lawebdelsoftware/ingenieria-de-software-1/unidad-vi
 * https://www.ecured.cu/Estilos_arquitect%C3%B3nicos
 
