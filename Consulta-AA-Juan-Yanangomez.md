@@ -25,7 +25,21 @@ Establecen un vocabulario común, donde se dan nombres a los componentes y conec
 -	Event-based
 -	Publisher-suscriber
 
-## ¿Qué es Estilo basado en servicios?
+## ¿Qué es Estilo basado en componentes?
+Una arquitectura basada en componentes describe una aproximación de ingeniería de software al diseño y desarrollo de un sistema. Esta arquitectura se enfoca en la descomposición del diseño en componentes funcionales o lógicos que expongan interfaces de comunicación bien definidas. Esto provee un nivel de abstracción mayor que los principios de orientación por objetos y no se enfoca en asuntos específicos de los objetos como los protocolos de comunicación y la forma como se comparte el estado.
+
+El estilo de arquitectura basado en componentes tiene las siguientes características:
+
+* Es un estilo de diseño para aplicaciones compuestas de componentes individuales.
+* Pone énfasis en la descomposición del sistema en componentes lógicos o funcionales que tienen interfaces bien definidas.
+* Define una aproximación de diseño que usa componentes discretos, los que se comunican a través de interfaces que contienen métodos, eventos y propiedades.
+### Principios Fundamentales
+* Reusable. Los componentes son usualmente diseñados para ser utilizados en escenarios diferentes por diferentes aplicaciones, sin embargo, algunos componentes pueden ser diseñados para tareas específicas.
+* Sin contexto especifico. Los componentes son diseñados para operar en diferentes ambientes y contextos. Información específica como el estado de los datos deben ser pasadas al componente en vez de incluirlos o permitir al componente acceder a ellos.
+* Extensible. Un componente puede ser extendido desde un componente existente para crear un nuevo comportamiento.
+* Encapsulado. Los componentes exponen interfaces que permiten al programa usar su funcionalidad. Sin revelar detalles internos, detalles del proceso o estado.
+* Independiente. Los Componentes están diseñados para tener una dependencia mínima de otros componentes. Por lo tanto los componentes pueden ser instalados en el ambiente adecuado sin afectar otros componentes o sistemas.
+
 
 ## ¿Qué es Estilo orientado a servicios?
 La arquitectura orientada a los servicios o en sus siglas en inglés (SOA) es un tipo de diseño de software que permite reutilizar sus elementos gracias a las interfaces de servicios que se comunican a través de una red con un lenguaje común. La SOA integra los elementos del software que se implementan y se mantienen por separado, y permite que se comuniquen entre sí y trabajen en conjunto para formar aplicaciones de software en distintos sistemas.
@@ -56,4 +70,5 @@ Este enfoque de desarrollo de software valora el nivel de detalle, la sencillez 
 * https://www.redhat.com/es/topics/microservices/what-are-microservices
 * https://www.javiergarzas.com/2015/06/microservicios.html
 * https://blog.powerdata.es/el-valor-de-la-gestion-de-datos/bid/394442/qu-es-la-arquitectura-orientada-a-servicios-soa?fbclid=IwAR1JzdU11U6Psp0yoIW7B0u_BiodXaV3w52UwzpXQGpt2djBiL3PVGTCe-E
+* https://sites.google.com/site/lawebdelsoftware/ingenieria-de-software-1/unidad-vi
 
