@@ -59,4 +59,5 @@ Este enfoque de desarrollo de software valora el nivel de detalle, la sencillez 
 * https://www.javiergarzas.com/2015/06/microservicios.html
 * https://blog.powerdata.es/el-valor-de-la-gestion-de-datos/bid/394442/qu-es-la-arquitectura-orientada-a-servicios-soa?fbclid=IwAR1JzdU11U6Psp0yoIW7B0u_BiodXaV3w52UwzpXQGpt2djBiL3PVGTCe-E
 * https://sites.google.com/site/lawebdelsoftware/ingenieria-de-software-1/unidad-vi
+* https://www.ecured.cu/Estilos_arquitect%C3%B3nicos
 
